@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<form>
+    <fieldset>
+<details>
+    <summary>
+        <big><big><b>График</b></big></big>
+    </summary>
+    <p><b>Значение по оси Ox</b></p>
+    <label><input type="radio" name="1">Марка</label><br>
+    <label><input type="radio" name="1">Модель</label><br>
+    <p><b>Значение по оси Oy</b></p>
+    <label><input type="checkbox" name="2">Максимальная мощность</label><br>
+    <label><input type="checkbox" name="2">Минимальная мощность</label><br>
+
+</details>
+</fieldset>
+<p></p>
+
+<fieldset>
+    <details>
+        <summary>
+            <big><big><b>Фильтр</b></big></big>
+        </summary><br>
+        <p><label>Марка машины: <input type="text" name="mark" placeholder="Введите марку"> </label> <br></p>      
+        <p><label>Модель: <input type="text" placeholder="Введите модель"></label></p>
+        <p><label>Тип кузова: <input type="text" name="type" placeholder="Введите тип кузова"> </label> <br></p>
+        <p><label>Мощность: от: <input type="number" name="power" min="0" max="5000">
+        до: <input type="number" name="power" min="0" max="5000"> </label> <br></p>
+        <p><label>Двигатель: <input type="text" name="engeen" placeholder="Введите двигатель"></label></p>
+    </details>
+</fieldset>
+<p></p>
+
+<fieldset>
+<details>
+    <summary>
+        <big><big><b>Сортировка</b></big></big>
+        
+    </summary>
+<p>Первый уровень:
+<select name="sort1">
+<option>Нет</option>
+<option>Марка</option>
+<option>Модель</option>
+<option>Мощность</option>
+<option>Тип</option>
+<option>Двигатель</option>
+</select>
+по убыванию? <input type="checkbox" name="desc2">
+</p>
+<p>Второй уровень:
+<select name="sort2">
+<option>Нет</option>
+<option>Марка</option>
+<option>Модель</option>
+<option>Мощность</option>
+<option>Тип</option>
+<option>Двигатель</option>
+</select>
+по убыванию? <input type="checkbox" name="desc2">
+</p>
+<p>Третий уровень:
+<select name="sort3">
+<option>Нет</option>
+<option>Марка</option>
+<option>Модель</option>
+<option>Мощность</option>
+<option>Тип</option>
+<option>Двигатель</option>
+</select>
+по убыванию? <input type="checkbox" name="desc3">
+</p>
+<input type="submit" value="Сортировать">
+
+</details>
+</form>
+</fieldset>
+<p></p>
+<hr>
+
+
+<h2>Таблица автомобилей</h2>
+<table border="1" cellpadding="6" cellspacing="0" width="80%">
+<thead>
+<tr>
+<th>Марка</th>
+<th>Модель</th>
+<th>Мощность (л.с.)</th>
+<th>Тип кузова</th>
+<th>Двигатель</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Toyota</td><td>Corolla</td><td>140</td><td>Седан</td><td>1.8L I4</td></tr>
+<tr><td>Honda</td><td>Civic</td><td>158</td><td>Седан</td><td>2.0L I4</td></tr>
+<tr><td>BMW</td><td>320i</td><td>180</td><td>Седан</td><td>2.0L Turbo</td></tr>
+<tr><td>Ford</td><td>Mustang</td><td>435</td><td>Купе</td><td>5.0L V8</td></tr>
+<tr><td>Mercedes</td><td>C200</td><td>184</td><td>Седан</td><td>2.0L Turbo</td></tr>
+<tr><td>Audi</td><td>A4</td><td>190</td><td>Седан</td><td>2.0L Turbo</td></tr>
+<tr><td>Toyota</td><td>RAV4</td><td>203</td><td>Внедорожник</td><td>2.5L I4</td></tr>
+<tr><td>Hyundai</td><td>Tucson</td><td>164</td><td>Внедорожник</td><td>2.0L I4</td></tr>
+<tr><td>BMW</td><td>X5</td><td>300</td><td>Внедорожник</td><td>3.0L Turbo</td></tr>
+<tr><td>Ford</td><td>Focus</td><td>150</td><td>Хэтчбек</td><td>1.5L Turbo</td></tr>
+<tr><td>Toyota</td><td>Camry</td><td>203</td><td>Седан</td><td>2.5L I4</td></tr>
+<tr><td>Honda</td><td>Accord</td><td>192</td><td>Седан</td><td>1.5L Turbo</td></tr>
+<tr><td>Audi</td><td>Q5</td><td>248</td><td>Внедорожник</td><td>2.0L Turbo</td></tr>
+<tr><td>Mercedes</td><td>GLE</td><td>329</td><td>Внедорожник</td><td>3.0L Turbo</td></tr>
+<tr><td>Toyota</td><td>Prius</td><td>121</td><td>Хэтчбек</td><td>1.8L Hybrid</td></tr>
+<tr><td>Ford</td><td>Explorer</td><td>290</td><td>Внедорожник</td><td>3.5L V6</td></tr>
+<tr><td>BMW</td><td>M3</td><td>425</td><td>Купе</td><td>3.0L Turbo</td></tr>
+<tr><td>Honda</td><td>CR-V</td><td>190</td><td>Внедорожник</td><td>1.5L Turbo</td></tr>
+<tr><td>Hyundai</td><td>Elantra</td><td>147</td><td>Седан</td><td>2.0L I4</td></tr>
+<tr><td>Audi</td><td>A6</td><td>255</td><td>Седан</td><td>2.0L Turbo</td></tr>
+<tr><td>Toyota</td><td>Yaris</td><td>106</td><td>Хэтчбек</td><td>1.5L I4</td></tr>
+<tr><td>Ford</td><td>F-150</td><td>290</td><td>Пикап</td><td>3.3L V6</td></tr>
+<tr><td>BMW</td><td>i3</td><td>170</td><td>Хэтчбек</td><td>Электро</td></tr>
+<tr><td>Toyota</td><td>Highlander</td><td>295</td><td>Внедорожник</td><td>3.5L V6</td></tr>
+<tr><td>Mercedes</td><td>S-Class</td><td>362</td><td>Седан</td><td>3.0L Turbo</td></tr>
+<tr><td>Audi</td><td>TT</td><td>220</td><td>Купе</td><td>2.0L Turbo</td></tr>
+<tr><td>Hyundai</td><td>Kona</td><td>175</td><td>Внедорожник</td><td>1.6L Turbo</td></tr>
+<tr><td>Honda</td><td>Fit</td><td>130</td><td>Хэтчбек</td><td>1.5L I4</td></tr>
+<tr><td>Ford</td><td>Edge</td><td>250</td><td>Внедорожник</td><td>2.0L Turbo</td></tr>
+<tr><td>Toyota</td><td>Supra</td><td>335</td><td>Купе</td><td>3.0L Turbo</td></tr>
+<tr><td>BMW</td><td>X3</td><td>248</td><td>Внедорожник</td><td>2.0L Turbo</td></tr>
+<tr><td>Mercedes</td><td>A-Class</td><td>136</td><td>Хэтчбек</td><td>1.3L Turbo</td></tr>
+<tr><td>Audi</td><td>RS6</td><td>560</td><td>Универсал</td><td>4.0L TwinTurbo</td></tr>
+<tr><td>Hyundai</td><td>Santa Fe</td><td>185</td><td>Внедорожник</td><td>2.4L I4</td></tr>
+<tr><td>Honda</td><td>Odyssey</td><td>280</td><td>Минивэн</td><td>3.5L V6</td></tr>
+<tr><td>Toyota</td><td>4Runner</td><td>270</td><td>Внедорожник</td><td>4.0L V6</td></tr>
+<tr><td>Ford</td><td>Transit</td><td>125</td><td>Фургон</td><td>2.2L Diesel</td></tr>
+<tr><td>BMW</td><td>7 Series</td><td>335</td><td>Седан</td><td>3.0L Turbo</td></tr>
+<tr><td>Mercedes</td><td>CLA</td><td>177</td><td>Купе</td><td>2.0L Turbo</td></tr>
+<tr><td>Audi</td><td>A3</td><td>170</td><td>Хэтчбек</td><td>1.8L Turbo</td></tr>
+<tr><td>Hyundai</td><td>i30</td><td>120</td><td>Хэтчбек</td><td>1.0L Turbo</td></tr>
+<tr><td>Toyota</td><td>Corolla Hatchback</td><td>168</td><td>Хэтчбек</td><td>2.0L I4</td></tr>
+<tr><td>Honda</td><td>S2000</td><td>240</td><td>Родстер</td><td>2.0L I4</td></tr>
+<tr><td>Ford</td><td>Ka</td><td>69</td><td>Хэтчбек</td><td>1.2L I4</td></tr>
+<tr><td>BMW</td><td>Z4</td><td>255</td><td>Родстер</td><td>2.0L Turbo</td></tr>
+<tr><td>Mercedes</td><td>G-Class</td><td>563</td><td>Внедорожник</td><td>5.5L V8</td></tr>
+<tr><td>Audi</td><td>Q7</td><td>333</td><td>Внедорожник</td><td>3.0L Turbo</td></tr>
+<tr><td>Hyundai</td><td>Genesis</td><td>365</td><td>Седан</td><td>3.3L Turbo</td></tr>
+<tr><td>Toyota</td><td>Corolla Altis</td><td>132</td><td>Седан</td><td>1.6L I4</td></tr>
+<tr><td>Ford</td><td>Bronco</td><td>270</td><td>Внедорожник</td><td>2.3L Turbo</td></tr>
+</tbody>
+</table>
+
+
+<footer>
+<p align="center">Группа: Б9123-09-03-04(2пг); Троянов М.Е.</p>
+</footer>
+</body>
+</html>

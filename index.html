@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Туристический блог</title>
+
+
+<style>
+    .header {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+        background-color: #130d0d;
+        padding: 15px 20px;
+        color: white;
+        font-family: reggae one;
+    }
+    .logo {
+        color: #00c48f;
+        font-weight: bold;
+    }
+    .menu {
+        display: flex;
+        gap: 1px;
+    }
+    .item {
+        color: #ffffff;
+        text-decoration: none;
+        padding: 10px 15px;
+        border-left: 1px solid #b1b1b1;
+    }
+    .item.active {
+        background-color: #00a876;
+        color: white;
+    }
+    .item:hover {
+        background-color: #444;
+    }
+
+    .gallery{
+        display: grid;
+        grid-template-columns: 1fr 1fr 2fr 1fr 1fr;
+        margin: 20px auto;       
+        gap: 2px;
+    }
+    .gallery img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: center;        
+        background-color: #130d0d;
+        padding: 15px 20px;
+        color: white;
+        font-family: sans-serif;              
+    }
+
+    .centerr{
+        display: flex;
+        justify-content: space-evenly;
+
+    }
+    .card{
+        margin: 10px;
+        display: flex;
+        flex-direction: column;        
+    }
+    .centerAlign{
+      align-items: center;
+    }
+    .circlee{
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        padding: 3px;
+        object-fit: cover;
+    }
+    .card > h3{
+        margin: 0;
+
+    }
+    .btn{
+        background: #00a876;
+        color: white;
+        margin: 5px;
+        border: solid thin green;
+        border-radius: 4px;
+        padding: 2px 13px;
+        font-size: 13px;
+        font-family: sans-serif;
+    }
+    .btn:hover{
+        background: green;        
+    }
+    .centerr h3{
+        font-family: reggae one;
+    }
+    .centerr p{
+        font-family: sans-serif;
+        font-style:italic;
+        margin: 0;
+    }
+
+    .main{ 
+        margin: 0 auto;
+        width: 80%;
+    }
+    .setone{
+        padding: 20px;
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+        gap: 1%;
+        align-items: center;
+    }
+    .settwo{
+        padding: 20px;
+        display: grid;
+        gap: 1%;
+        grid-template-columns: 3fr 1fr;
+        align-items: center;
+    }
+    .rightAlign{
+      text-align: right;
+    }
+    .main img{
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      vertical-align: center;
+    }
+    .main p {
+      font-family: courier new;
+      font-size: 18px;
+      font-style: italic;
+      line-height:1.2;     
+    }
+    .main h3{
+        font-style: italic;
+        font-size:0.3in;
+        line-height: 3;
+    }
+
+    @media (max-width: 800px) {
+    .menu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        text-align: center;
+    }
+    .item {
+        border-right: 1px solid #b1b1b1;
+    }
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+    .centerr {
+        flex-direction: column;
+        align-items: center;
+    }
+    .setone,
+    .settwo {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .rightAlign {
+        text-align: center;
+    }
+    .main img {
+        height: auto;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">Самые быстрые автомобили</div>
+        <nav class="menu">
+            <a href="#" class="item active">Главная</a>
+            <a href="table.html" class="item">Таблица</a>
+            <a href="car.html" class="item">Описание</a>
+        </nav>
+    </header>
+    <div class="main">
+        <div class="gallery">
+            <img class="img" src="picturess/111.png" alt="Ferrari">
+            <img class="img" src="picturess/222.png" alt="Bugatti">
+            <img class="img" src="picturess/555.png" alt="Koenigsegg">
+            <img class="img" src="picturess/444.png" alt="Lada">
+            <img class="img" src="picturess/333.png" alt="Lamborghini">
+        </div>
+    </div>
+
+    <div class="centerr">
+        <div class="card centerAlign">
+          <img class="circlee" src="picturess/111.png" alt="Ferrari">
+          <h3>Ferrari</h3>
+          <p>Скорость и стиль</p>
+          <button class="btn">Подробнее»</button>
+        </div>
+        <div class="card centerAlign">
+          <img class="circlee" src="picturess/222.png" alt="Bugatti">
+          <h3>Bugatti</h3>
+          <p>Эталон мощности</p>
+          <button class="btn">Подробнее»</button>
+        </div>
+        <div class="card centerAlign">
+          <img class="circlee" src="picturess/555.png" alt="Koenigsegg">
+          <h3>Koenigsegg</h3>
+          <p>Шведская мощь</p>
+          <button class="btn">Подробнее»</button>
+        </div>
+        <div class="card centerAlign">
+          <img class="circlee" src="picturess/444.png" alt="Lada">
+          <h3>Lada</h3>
+          <p>Народный выбор</p>
+          <button class="btn">Подробнее»</button>
+        </div>
+        <div class="card centerAlign">
+          <img class="circlee" src="picturess/333.png" alt="Lamborghini">
+          <h3>Lamborghini</h3>
+          <p>Итальянская страсть</p>
+          <button class="btn">Подробнее»</button>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="setone">
+            <img src="picturess/111.png" alt="Ferrari">
+            <div class="card">
+                <h3>Ferrari 812 Superfast</h3>
+                <p>Флагманский V12 с мощностью 800 л.с., разгон до 100 км/ч за 2.9 секунды. Итальянская классика и инженерное совершенство. 
+                  Модель создана для тех, кто ценит сочетание высокой динамики и непревзойдённого драйверского опыта.</p>
+                <a href="car.html">Подробнее»</a>
+            </div>
+        </div>
+        <div class="settwo">            
+            <div class="card rightAlign">
+                <h3>Koenigsegg Agera R</h3>
+                <p>Шведский гиперкар мощностью более 1100 л.с., известный своими мировыми рекордами скорости и уникальным дизайном. Этот инженерный шедевр разгоняется 
+                  до 100 км/ч за 2.8 секунды и способен работать на биотопливе.</p>
+                <a href="#">Подробнее»</a>
+            </div>
+            <img src="picturess/555.png" alt="Koenigsegg">
+        </div>
+        <div class="setone">
+            <img src="picturess/333.png" alt="Lamborghini">
+            <div class="card">
+                <h3>Lamborghini Aventador</h3>
+                <p>700 л.с., двигатель V12, кузов из углеволокна и безупречная аэродинамика — мощь и стиль в одном кузове. 
+                  Aventador не просто впечатляет цифрами — он дарит ощущение настоящего суперкара, где каждая деталь работает на максимальную производительность. </p>
+                <a href="#">Подробнее»</a>
+            </div>
+        </div>
+
+    </div>  
+
+    <footer class="footer">
+        2025 | Б9123-09-03-04 | Троянов М.Е.
+    </footer>
+
+</body>
+
+</html>
+
+
